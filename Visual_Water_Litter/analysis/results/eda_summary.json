@@ -1,0 +1,57 @@
+{
+  "total_images": 296,
+  "valid_images": 295,
+  "formats": {
+    "JPG": 268,
+    "PNG": 17,
+    "JPEG": 7,
+    "WEBP": 3
+  },
+  "width_stats": {
+    "min": 250,
+    "median": 1024.0,
+    "mean": 1326.94,
+    "max": 8256
+  },
+  "height_stats": {
+    "min": 160,
+    "median": 639.0,
+    "mean": 848.18,
+    "max": 5183
+  },
+  "file_size_kb_stats": {
+    "min": 9.15,
+    "median": 155.28,
+    "mean": 547.79,
+    "max": 14237.28
+  },
+  "brightness_stats": {
+    "min": 38.05,
+    "median": 118.33,
+    "mean": 118.38,
+    "std": 27.38,
+    "max": 227.49
+  },
+  "rgb_channel_means": {
+    "red": 113.85,
+    "green": 121.05,
+    "blue": 116.55
+  },
+  "charts": [
+    "eda_format_distribution.png",
+    "eda_dimensions_scatter.png",
+    "eda_width_height_distribution.png",
+    "eda_filesize_distribution.png",
+    "eda_brightness_distribution.png",
+    "eda_rgb_channel_analysis.png",
+    "eda_sample_images.png"
+  ],
+  "observations": [
+    "Total valid images analyzed: 295 (corrupted: 1) stored in a single unlabelled folder.",
+    "Format breakdown: JPG: 268, PNG: 17, JPEG: 7, WEBP: 3.",
+    "Image widths span 250\u20138256 px (median 1024 px) and heights span 160\u20135183 px (median 639 px), indicating heterogeneous resolutions that require resizing/normalization prior to neural network ingestion.",
+    "File sizes range from 9.2 KB to 14237.3 KB (median 155.3 KB, total 157.81 MB).",
+    "Mean grayscale brightness averages 118.38 (std 27.38, range 38.0\u2013227.5).",
+    "Channel means across the dataset are Red=113.85, Green=121.05, Blue=116.55."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "dataset_name": "waterpollution",
+  "source_folder": "dataset/waterpollution/original_images",
+  "labels_present": false,
+  "folder_structure": {
+    "type": "Single flat folder (unlabelled)",
+    "path": "dataset/waterpollution/original_images/",
+    "subfolders": []
+  },
+  "total_images": 296,
+  "valid_images": 295,
+  "corrupted_images": 1,
+  "image_formats": {
+    "JPG": 269,
+    "PNG": 17,
+    "JPEG": 7,
+    "WEBP": 3
+  },
+  "color_modes": {
+    "RGB": 280,
+    "RGBA": 10,
+    "P": 5
+  },
+  "image_dimensions": {
+    "width": {
+      "min": 250,
+      "median": 1024.0,
+      "mean": 1326.94,
+      "max": 8256
+    },
+    "height": {
+      "min": 160,
+      "median": 639.0,
+      "mean": 848.18,
+      "max": 5183
+    }
+  },
+  "image_sizes": {
+    "total_bytes": 165477508,
+    "total_mb": 157.81,
+    "min_kb": 0.21,
+    "median_kb": 154.32,
+    "mean_kb": 545.94,
+    "max_kb": 14237.28
+  },
+  "sample_images": [
+    "158166053-H-1024x700.webp",
+    "image_000.jpg",
+    "image_001.jpg",
+    "image_002.jpeg",
+    "image_003.jpg",
+    "image_004.jpg",
+    "image_005.jpg",
+    "image_006.png",
+    "image_007.jpg",
+    "image_008.jpg",
+    "image_009.jpg",
+    "image_010.jpg"
+  ],
+  "generated_charts": [
+    "overview_format_distribution.png",
+    "overview_sample_images.png"
+  ]
+}
