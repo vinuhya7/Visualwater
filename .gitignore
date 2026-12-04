@@ -1,0 +1,7 @@
+node_modules/
+dist/
+visual water dataset/
+__pycache__/
+*.pyc
+.venv/
+venv/
